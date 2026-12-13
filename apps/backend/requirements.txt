@@ -17,7 +17,7 @@ django-cors-headers==4.9.0
 django-countries==9.1.0
 django-ses==4.8.2
 django-storages==1.14.6
-Django==6.1.2
+Django==6.1.4
 djangorestframework==3.18.3
 djangorestframework_simplejwt==5.5.1
 dotenv==0.9.9
